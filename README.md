@@ -199,9 +199,10 @@ Exemplo de resultado registrado:
 
 | Configuração | Taxa Alvo | Memória | Tempo Histórico | Tempo Consultas | Dispensadas | Verificações | Alarmes falsos | Taxa Observada |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| A | 5% | 1,49 MB | 6,37 s | 0,93 s | 332197 | 167803 | 17662 | 5,05% |
-| B | 1% | 2,29 MB | 7,19 s | 1,02 s | 346416 | 153584 | 3443 | 0,98% |
-| C | 0,1% | 3,43 MB | 8,02 s | 1,15 s | 349499 | 150501 | 360 | 0,10% |
+| A | 5% | 1,49 MB | 6,34 s | 1,28 s | 332197 | 167803 | 17662 | 5,05% |
+| B | 1% | 2,29 MB | 7,31 s | 1,37 s | 346416 | 153584 | 3443 | 0,98% |
+| C | 0,1% | 3,43 MB | 8,06 s | 1,55 s | 349499 | 150501 | 360 | 0,10% |
+| D | 10,0% | 1,14 MB | 6,41s | 1,30s | 314809 | 185191 | 35050 | 10,02% |
 
 ## Análise dos resultados
 A configuração de 5% utiliza menos memória, mas produz mais consultas encaminhadas ao SQLite e uma taxa observada maior. O Bloom Filter fica mais compacto, porém menos seletivo.
