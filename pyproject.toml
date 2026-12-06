@@ -1,0 +1,26 @@
+[project]
+name = "sentinela-cybersecurity"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Larissa Conti", email = "laricbarros@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.165.0",
+    "mmh3>=5.3.1",
+    "uvicorn>=0.55.0",
+]
+
+[project.scripts]
+sentinela-cybersecurity = "sentinela_cybersecurity:main"
+
+[tool.uv]
+package = false
+
+[dependency-groups]
+dev = [
+    "httpx2>=2.18.0",
+    "pytest>=9.2.0",
+]

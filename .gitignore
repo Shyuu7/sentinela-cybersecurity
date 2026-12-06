@@ -1,0 +1,30 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+venv/
+
+#IDE
+.vscode
+
+.pytest_cache
+
+# Arquivos de dados gerados
+dados/*.txt
+dados/*.db
+dados/*.tmp
+dados/*.json
+
+# Artefatos gerados pelo Bloom Filter e banco de dados
+dados/*.filter
+dados/*.bloom
+
+# Resultados de experimentos
+tests/resultados_experimento*.txt
+tests/relatorio_*.txt
